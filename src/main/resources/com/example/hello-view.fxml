@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.control.Button?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <Label text="JavaFX マルチスレッド規則をあえて破る例"/>
+    <Label fx:id="statusLabel" text="ボタンをクリックしてください"/>
+    <Button text="❌ エラーを発生させる（スレッド規則違反）" onAction="#onFailTaskButtonClick" style="-fx-font-size: 12;"/>
+    <Button text="✓ 正しい方法（Platform.runLater使用）" onAction="#onCorrectTaskButtonClick" style="-fx-font-size: 12;"/>
+</VBox>
